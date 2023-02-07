@@ -12,4 +12,4 @@ https://github.com/TerminalWitchcraft/leetcode.vim
 
 https://github.com/Vssblt/leetcode.vim
 
-https://github.com/zhoupro/leetcode.vim
+https://github.com/zhoupro/leetcode.vim (branch top151)
